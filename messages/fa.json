@@ -1,0 +1,66 @@
+{
+  "PAGE-LOGIN": {
+  },
+  "PAGE-HOME": {
+    "help": {
+      "header": "در قطره به کمک شما یاری رسانده ایم",
+      "report-link": "برای دریافت گزارش ماهانه کلیک کنید"
+    },
+    "causes":  {
+      "header": "سایر دسته بندی بیماری ها"
+    },
+    "future-events":  {
+      "header": "چرا قطره؟"
+    },
+    "testimonial":  {
+      "header": "حمایت شما"
+    }
+  },
+  "PAGE-REGISTER": {
+  },
+  "PAGE-RESET-PASS": {
+  },
+  "FOOTER": {
+    "copyright": "کپی رایت @ تست"
+  },
+  "COMMON": {
+    "logo": "خیریه قطره",
+    "donate-btn": "حمایت می کنم",
+    "share-btn": "به اشتراک گذاری",
+    "call-us": "تماس با ما",
+    "email-us": "آدرس ایمیل"
+  },
+  "SIDEBAR": {
+  },
+  "TABLES": {
+  },
+  "EDGESERVICES": {
+  },
+  "MENU": {
+    "home": "خانه",
+    "disease": "بیماری",
+    "diseases": {
+      "respiratory": "تنفسی",
+      "musculoskeletal": "عضلات و استخوان",
+      "immune": "سیستم ایمنی"
+    },
+    "join": "به قطره می پیوندم",
+    "joins": {
+      "patient": "اگر بیمار هستید",
+      "volunteer": "اگر داوطلب هستید",
+      "pharmecy": "اگر داروخانه هستید",
+      "company": "اگر شرکت هستید"
+    },
+    "about": "درباره ما",
+    "abouts": {
+      "story": "داستان ما",
+      "prospect": "چشم انداز",
+      "our-work": "نحوه کار ما",
+      "members": "اعضا و هیات مدیره",
+      "permission": "مجوز و اساسنامه"
+    },
+    "contact": "تماس با ما",
+    "market": "فروشگاه",
+    "finance": "گزارش مالی"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "PAGE-LOGIN": {
+  },
+  "PAGE-HOME": {
+    "help": {
+      "header": "How can you help us?",
+      "report-link": "You can support us by donating, volunteering your time, or providing food supplies."
+    },
+    "causes":  {
+      "header": "Causes where need your help"
+    },
+    "future-events":  {
+      "header": "Upcoming Events Near You"
+    },
+    "testimonial":  {
+      "header": "Check what our donators are saying"
+    }
+  },
+  "PAGE-REGISTER": {
+  },
+  "PAGE-RESET-PASS": {
+  },
+  "FOOTER": {
+    "copyright": "Copyright © X. All rights reserved."
+  },
+  "COMMON": {
+    "logo": "Ghatreh Charity",
+    "donate-btn": "Donate Now",
+    "share-btn": "Share Now",
+    "call-us": "Call us now",
+    "email-us": "Email us at"
+  },
+  "SIDEBAR": {
+  },
+  "TABLES": {
+  },
+  "EDGESERVICES": {
+  },
+  "MENU": {
+    "home": "Home",
+    "disease": "Disease",
+    "diseases": {
+      "respiratory": "Respiratory",
+      "musculoskeletal": "Musculoskeletal",
+      "immune": "Immune System"      
+    },
+    "join": "join",
+    "joins": {
+      "patient": "If you are Patient",
+      "volunteer": "If you are Volunteer",
+      "pharmecy": "If you are Pharmecy",
+      "company": "If you are Company"
+    },
+    "about": "About Us",
+    "abouts": {
+      "story": "Our Story",
+      "prospect": "Prospects",
+      "our-work": "How we work",
+      "members": "How we work",
+      "permission": "How we work"
+    },
+    "contact": "Contact Us",
+    "market": "Market",
+    "finance": "Financial report"
+  }
+}
